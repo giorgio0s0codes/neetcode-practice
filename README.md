@@ -20,7 +20,7 @@ A starting template for new problems is in [template.py](template.py).
 
 | Topic | Solved |
 | --- | --- |
-| Arrays & Hashing | 6 |
+| Arrays & Hashing | 7 |
 | Two Pointers | 6 |
 | Sliding Window | 6 |
 | Stack | 0 |
